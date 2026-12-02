@@ -1,1 +1,16 @@
-# Java-DSA-Journey
+# Java DSA Journey 🚀
+
+Documenting my daily Data Structures & Algorithms practice in Java from scratch—focusing on strong logic building, manual dry runs, and daily consistency.
+
+## 📅 Daily Progress Tracker
+
+| Day | Topic | Programs Covered | Status |
+| :--- | :--- | :--- | :--- |
+| **Day 1** | Basics & Scanner Input | `Info.java`, `MathOps.java`, `SimpleIntrest.java` | ✅ Completed |
+| **Day 2** | Operators & `if-else` Conditions | `EvenOdd.java`, `LargestOfThree.java`, `LeapYear.java` | ✅ Completed |
+| **Day 3** | Loops (`for`, `while`, `do-while`) | *Coming soon...* | ⏳ Up Next |
+
+## 🛠️ Tech Stack
+* **Language:** Java
+* **IDE:** VS Code
+* **Version Control:** Git & GitHub
