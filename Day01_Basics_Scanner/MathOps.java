@@ -1,3 +1,4 @@
+// Q2: Take numbers as input and perform basic arithmetic operations.
 package Day01_Basics_Scanner;
 import java.util.Scanner;
 public class MathOps {

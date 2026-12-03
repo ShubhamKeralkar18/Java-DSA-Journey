@@ -1,3 +1,4 @@
+// Q1: Take basic user details as input using Scanner and print them.
 package Day01_Basics_Scanner;
 import java.util.Scanner;
 public class Info {
