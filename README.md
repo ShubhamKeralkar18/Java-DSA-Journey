@@ -9,6 +9,7 @@ Documenting my daily Data Structures & Algorithms practice in Java from scratch�
 | **Day 1** | Basics & Scanner Input | `Info.java`, `MathOps.java`, `SimpleIntrest.java` | ✅ Completed |
 | **Day 2** | Operators & `if-else` Conditions | `EvenOdd.java`, `LargestOfThree.java`, `LeapYear.java` | ✅ Completed |
 | **Day 3** | Loops (`for`, `while`, `do-while`) | `PrintNumber.java`, `SumOfN.java`, `Table.java` | ✅ Completed |
+| **Day 4** | Loop Logic & Number Problems | `Factorial.java`, `CountDigits.java`, `ReverseNumber.java` | ✅ Completed |
 
 ## 🛠️ Tech Stack
 - **Language:** Java
