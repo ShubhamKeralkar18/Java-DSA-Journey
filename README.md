@@ -12,6 +12,7 @@ Documenting my daily Data Structures & Algorithms practice in Java from scratch�
 | **Day 4** | Loop Logic & Number Problems | `Factorial.java`, `CountDigits.java`, `ReverseNumber.java` | ✅ Completed |
 | **Day 5** | Classic Number Logic | `Palindrome.java`, `PrimeCheck.java`, `Fibonacci.java` | ✅ Completed |
 | **Day 6** | Nested Loops & Star Patterns | `StarTriangle.java`, `InvertedTriangle.java`, `NumberTriangle.java` | ✅ Completed |
+| **Day 7** | Functions & Methods | `SumMethod.java`, `EvenOddMethod.java`, `FactorialMethod.java` | ✅ Completed |
 
 ## 🛠️ Tech Stack
 - **Language:** Java
